@@ -5,7 +5,6 @@ Ele permite cadastrar usuários com nome, email e senha, salvar no MySQL e visua
 
 O projeto é ideal para estudos, testes com Postman, e para treinar lógica de APIs e conexão com banco de dados.
 
----
 
 ## Estrutura do projeto
 
@@ -21,10 +20,7 @@ CADASTROS/
     ├─ script.js       -> Lógica do frontend, comunicação com backend via fetch
     └─ style.css       -> Estilo do site
 
----
 
-
----
 
 ## Tecnologias usadas
 
@@ -33,7 +29,7 @@ CADASTROS/
 - Banco de dados: MySQL (usando MySQL Workbench)  
 - Teste de API: Postman  
 
----
+
 
 ## Como rodar
 
@@ -71,7 +67,7 @@ Servidor rodando em http://localhost:3000
 Conectado ao MySQL
 
 
----
+
 
 ## Frontend
 
@@ -84,7 +80,7 @@ Conectado ao MySQL
 Voce pode conferir no banco:
 SELECT * FROM users;
 
----
+
 
 ## Testando a API no Postman
 
@@ -103,7 +99,7 @@ URL: http://localhost:3000/api/users
 Método: GET
 Retorna todos os usuários cadastrados
 
----
+
 
 ## Fluxo do sistema
 
@@ -114,12 +110,12 @@ Retorna todos os usuários cadastrados
 5. Frontend mostra a mensagem ao usuário.
 6. É possível testar a API isoladamente usando Postman
 
----
+
 
 ## Possíveis erros comuns
 
 ER_ACCESS_DENIED_ERROR: senha/usuário do MySQL incorretos ou se não houver senha cadastrada no DB → conferir db.js.
 Invalid protocol: post http no Postman → não escrever “post” na URL, selecionar método POST no menu.
 
----
+
 
